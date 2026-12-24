@@ -1,0 +1,14 @@
+(function(){let e=2048,t=`#version 300 es
+precision highp float; precision highp int; precision highp usampler2D;
+uniform usampler2D mem; uniform int loops; out uvec4 res;
+void main(){
+  uvec4 h = uvec4(gl_FragCoord.x, gl_FragCoord.y, gl_FragCoord.x * 7919.0, gl_FragCoord.y * 104729.0) + 1u;
+  vec4 f = vec4(h & 1023u) / 1024.0 + 0.5;
+  for (int i = 0; i < loops; i++) {
+    h = (h ^ (h >> 13u)) * 1274126177u + uvec4(h.w, h.x, h.y, h.z);
+    if ((i & 7) == 0) h ^= texelFetch(mem, ivec2(h.xy % ${e}u), 0);
+    f = fract(f * 1.6180339 + 0.31) + 0.25;
+  }
+  res = h ^ floatBitsToUint(f);
+}`,n=e=>postMessage(e),r=e=>new Promise(t=>setTimeout(t,e)),i=!1,a=null,o=null,s=null;function c(){if(o&&!o.isContextLost())return!0;let n=new OffscreenCanvas(16,16).getContext(`webgl2`,{powerPreference:`high-performance`,antialias:!1,depth:!1});if(!n)return!1;let r=n.createProgram();for(let[e,i]of[[n.VERTEX_SHADER,`#version 300 es
+void main(){ vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2); gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0); }`],[n.FRAGMENT_SHADER,t]]){let t=n.createShader(e);n.shaderSource(t,i),n.compileShader(t),n.attachShader(r,t)}if(n.linkProgram(r),!n.getProgramParameter(r,n.LINK_STATUS))return!1;n.useProgram(r);let i=new Uint32Array(e*e*4),c=0x92d68ca2;for(let e=0;e<i.length;e++)c^=c<<13,c^=c>>>17,c^=c<<5,i[e]=c;n.bindTexture(n.TEXTURE_2D,n.createTexture()),n.texImage2D(n.TEXTURE_2D,0,n.RGBA32UI,e,e,0,n.RGBA_INTEGER,n.UNSIGNED_INT,i),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MIN_FILTER,n.NEAREST),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MAG_FILTER,n.NEAREST);let l=n.createRenderbuffer();return n.bindRenderbuffer(n.RENDERBUFFER,l),n.renderbufferStorage(n.RENDERBUFFER,n.RGBA32UI,512,512),n.bindFramebuffer(n.FRAMEBUFFER,n.createFramebuffer()),n.framebufferRenderbuffer(n.FRAMEBUFFER,n.COLOR_ATTACHMENT0,n.RENDERBUFFER,l),n.checkFramebufferStatus(n.FRAMEBUFFER)===n.FRAMEBUFFER_COMPLETE&&(n.viewport(0,0,512,512),s=n.getUniformLocation(r,`loops`),a=null,o=n,!0)}let l=1;function u(e){let t=o;for(let e=0;e<l;e++)t.drawArrays(t.TRIANGLES,0,3);t.readPixels(0,0,512,512,t.RGBA_INTEGER,t.UNSIGNED_INT,e)}async function d(e,t){if(i=!1,!c())return n({kind:`end`,result:`none`,rate:0});let d=o;d.uniform1i(s,1200);let f=/* @__PURE__ */ new Uint32Array(1048576);if(!a||!t){l=1,u(f);let e=performance.now();u(f),l=Math.max(1,Math.min(200,Math.round(40/Math.max(.2,performance.now()-e)))),u(f),a=f.slice()}let p=a,m=performance.now(),h=0,g=0;for(;;){u(f),h+=l;let t=(performance.now()-m)/1e3,a=h/t;if(d.isContextLost())return o=null,n({kind:`end`,result:`lost`,rate:a});for(let e=0;e<f.length;e++)if(f[e]!==p[e])return n({kind:`end`,result:`errors`,rate:a});if(i)return n({kind:`end`,result:`stopped`,rate:a});if(t>=e)return n({kind:`end`,result:`ok`,rate:a});t-g>=.5&&(g=t,n({kind:`tick`,left:Math.ceil(e-t),rate:a})),await r(0)}}onmessage=e=>{e.data.cmd===`stop`?i=!0:d(e.data.seconds,!!e.data.keepRef)}})();
