@@ -1,8 +1,9 @@
 {
-  "version": "0.4.4",
+  "version": "0.4.5",
   "url": "https://voltpc.github.io/download/Volt.exe",
-  "sha256": "71474c03d5cf54b45351999739d930a10ea277e3d7564c1f20d76de8dd893f03",
-  "size": 14075904,
-  "date": "2026-12-24T22:44:09.102Z",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ2dnNGx0d09DNE1HaTNBRkZ6WThwbzVKS0FpcmpUOXkrRVdTckEzcWVZb2N2R3NWellBR0duT3BpaHdBdEh4cGc2d1B2QzBEM0FqRFo2T0tvMTZqZFlUVUxXQmtMM1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyMjUwCWZpbGU6Vm9sdC5leGUKTnJia0h2ck1FVTc3ZUNydU9DbEMzOC92di80RG1JM3l6UXgvYi9GQ2V2emFTcDVDRWFRTjNtcGNxbllyeWxmVEo1dzdqMUVpa3VQLy9SWjFKY25mQkE9PQo="
+  "sha256": "637240724410f9597869db38b35dfc20fa6a79650941714e259bd5ac04ca926c",
+  "size": 14076416,
+  "date": "2026-12-24T23:12:41.029Z",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ2dnNGx0d09DNExYUjNTSVkvRExsQVllYWpHaFZoc2EwNEQ0c05OVUFOZXJHMGRkZEQyRFVRNkJ4U3ZKRDV0eVFNT2Q4K2Y3amVQclhvdDNrL3Y1NHVEbEp6bDVzelFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUzOTYyCWZpbGU6Vm9sdC5leGUKbTlkQWxIT2VyTThLMkJwQzBTSHdPY2ZILzRBdlRhSWFvVVpRNTdxcHI1TWdXejdRd2d0SUZ6OHZTNmxrL3B1eFBuRFY1b0VtZHA0YjVWT1krREpSRHc9PQo=",
+  "notes": "- Обновления теперь приходят прямо с сайта Volt. Кнопка «Проверить обновления» есть в «Настройках».\n- На первом экране выбранный фон виден сразу.\n- Спокойные фоны стали заметнее: «Сетка», «Точки», «Рельеф», «Бумага» и «Мягкий свет» больше не похожи друг на друга.\n- Можно включать оптимизации одну за другой, не дожидаясь прошлой: ни одно нажатие не пропадает.\n- На обычном ПК убраны последние слова про ноутбук и тачпад."
 }
