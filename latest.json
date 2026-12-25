@@ -1,9 +1,45 @@
 {
-  "version": "0.4.6",
-  "url": "https://voltpc.github.io/download/Volt.exe",
-  "sha256": "58fd5688b388e1aaba01a2b358aee41904b0430474bf28c312cf5ca6c623b8de",
-  "size": 14076928,
-  "date": "2026-12-24T23:29:54.557Z",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ2dnNGx0d09DNERWT1NCUUJiR2tnaFJVSCtHVDFFVHU4S1VwY3FwRzBJNkF0ekNWYTFLdmd4Qk9VakxwM0tOOTE5b0FwTS9BNjNDQzVZUmV1Mm9lTGExa3NqS1Joa3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU0OTk2CWZpbGU6Vm9sdC5leGUKdm84M0Z0Z0YyL3JzSzhjT1l4NlVrMW5NcmJZTTBFbitsWkt2Y09IT3pZVnlNcXQ3MVBXNmNiZ2tvSUlUOVJMNW9ZUVgvSk4xaWhqOENvWFJXb2tCQnc9PQo=",
-  "notes": "- Проверка автообновления: поменяли одно слово в «Настройках». Если ты это видишь, обновления приходят."
+  "version": "0.5.0",
+  "url": "https://voltpc.github.io/download/0.5.0/Volt.exe",
+  "sha256": "8d115bc49175d3406348891ad6ef44f42d68182061a799a06c37562cd82cf232",
+  "size": 15868416,
+  "date": "2026-12-25T21:53:08.260Z",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ2dnNGx0d09DNENoOHV5QVROcG1JZWxGT055a0hsOTlRNFZzUnVzQStDaWpUc3ZRS25JSm8wVHBhRS9pOHkyb0xxYlU5elFIdDJEdzZLcDFvVDFVd21vVDhURmFKaHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM1NTg5CWZpbGU6Vm9sdC5leGUKNElxd2N5UkhOenpMclp4NnEvbXBUTmUzaHJhZ1laWkh6SDVYby9iaXlyOERDQXNEdUtTSWs0ZDZVYVFKZUp3eFJhN3FkajRPcEVmUk82VEUveVM2RFE9PQo=",
+  "notes": "- Свой бенчмарк. «Энергозал» и «Ночной город» нагружают компьютер до предела. В конце очки, уровень от Бронзы до Абсолюта и советы, что исправить.\n- Сравнение с другом. Вставь код друга, и Volt покажет, чей компьютер сильнее и в чём. Есть и картинка с результатом.\n- Глубокая чистка. Одной кнопкой забирает кэш программ, лишние установщики и снимки сбоев. Сначала покажет, сколько места освободится.\n- Драйверы и ремонт. Поиск драйверов работает на любом компьютере. Шесть ремонтов, которые чинили не до конца, исправлены. Появилась починка тачпада.\n- Пять новых оптимизаций. Полное выключение, компьютер не просыпается сам, Windows не перезагружается вечером, диски без паузы и максимум герц в играх для NVIDIA.\n- Обновления на весь экран. Теперь новая версия приходит такой карточкой: видно, что появилось, и ставится одной кнопкой.",
+  "card": {
+    "title": "Проверь компьютер на прочность",
+    "image": "https://voltpc.github.io/news/0.5.0.webp",
+    "items": [
+      {
+        "icon": "gauge",
+        "title": "Свой бенчмарк",
+        "text": "«Энергозал» и «Ночной город» нагружают компьютер до предела. В конце очки, уровень от Бронзы до Абсолюта и советы, что исправить."
+      },
+      {
+        "icon": "users",
+        "title": "Сравнение с другом",
+        "text": "Вставь код друга, и Volt покажет, чей компьютер сильнее и в чём. Есть и картинка с результатом."
+      },
+      {
+        "icon": "eraser",
+        "title": "Глубокая чистка",
+        "text": "Одной кнопкой забирает кэш программ, лишние установщики и снимки сбоев. Сначала покажет, сколько места освободится."
+      },
+      {
+        "icon": "wrench",
+        "title": "Драйверы и ремонт",
+        "text": "Поиск драйверов работает на любом компьютере. Шесть ремонтов, которые чинили не до конца, исправлены. Появилась починка тачпада."
+      },
+      {
+        "icon": "zap",
+        "title": "Пять новых оптимизаций",
+        "text": "Полное выключение, компьютер не просыпается сам, Windows не перезагружается вечером, диски без паузы и максимум герц в играх для NVIDIA."
+      },
+      {
+        "icon": "refresh",
+        "title": "Обновления на весь экран",
+        "text": "Теперь новая версия приходит такой карточкой: видно, что появилось, и ставится одной кнопкой."
+      }
+    ]
+  }
 }
