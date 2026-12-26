@@ -1,29 +1,44 @@
 {
-  "version": "0.7.0",
-  "url": "https://voltpc.github.io/download/0.7.0/Volt.exe",
-  "sha256": "5a7f4cb56e575698da5aa7d49661911b3ed0730e81039d394038a273457001cc",
-  "size": 17633280,
-  "date": "2026-12-26T15:40:40.799Z",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ2dnNGx0d09DNEtSQjVycWNuZy95UXZmTTNBeDRwbEJNcEovdm9FeHBOL0krNHNERUJEeFVqNmpTUkVrL25BVGJLZ010M2NHMVViQnFQc0g4cUsvYzV1ZEoxeVAxbUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk5NjQyCWZpbGU6Vm9sdC5leGUKaHE2eXdqelhWSmV0OVI3bnhQRkQ4TGx4SW5jRVFSaWlnZWdsVGFxOWFtT2ZDZDZYV1RIVnNWSHlVcTd3bTNBamk1STdMbEVndzc5aElXa0orK3FsQXc9PQo=",
-  "notes": "- Третий бенчмарк. Пустыня, древний храм, песчаный червь и путник с посохом. Идёт около 75 секунд в 4K.\n- Нагружает всё сразу. Видеокарта, процессор и память работают на пределе одновременно. Кадров будет меньше, чем в играх, так и задумано.\n- Сравни с другом. Результат «Бури» тоже виден в карточке друга, если включены «Друзья».",
+  "version": "0.7.1",
+  "url": "https://voltpc.github.io/download/0.7.1/Volt.exe",
+  "sha256": "a28e4bf1a44754a81347943ecc7d23f1bf51a2118a43320bd2f954e1974310e8",
+  "size": 17657856,
+  "date": "2026-12-26T21:53:59.497Z",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ2dnNGx0d09DNFBOUWUvdEhyU1RRWENyT09RMEhKckNCNERKNnVOY3oza1I4NDR0WHdyRmxlMitGWTJVRWdsc3oxOTh4cXJGZ2VlQWlYNEtpNjVWQmJUaVZqZjVQbXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyMDQwCWZpbGU6Vm9sdC5leGUKNmcrWUFXVENtbHVNVVZYYloxaysvU3NRaTV3QkFKQUhFa3NpNGZFd01BNXc1QUZhcXVMdm50N2hJUnhrWElSL3ppUEhHSzZsYzZnVmtEaVJtczlmRFE9PQo=",
+  "notes": "- Настройки графики друга. Нажми на игру в карточке друга: тени, текстуры и остальное, а рядом то, что стоит у тебя. Свои настройки включаются в «Друзьях» отдельной строкой.\n- Своя аватарка. Любая картинка с компьютера или один из семи цветов. Меняется сразу везде: вверху, в «Настройках» и у друзей.\n- Что сейчас работает. Новая кнопка справа сверху: пинг, чистка, запись игры и сколько занимает сам Volt. Забытое можно остановить там же.\n- Советы с кнопкой. Если нужна программа ноутбука или видеокарты, Volt сам её откроет.\n- Живой пинг не забывается. Если на график 10 минут никто не смотрит и игра не идёт, он остановится сам.\n- Все обновления рядом. Карточки прошлых версий можно листать. И сами они больше не пропадают.",
   "card": {
-    "title": "«Буря»: самый тяжёлый тест",
-    "image": "https://voltpc.github.io/news/0.7.0.webp",
+    "title": "Друзья показывают настройки игр",
+    "image": "https://voltpc.github.io/news/0.7.1.webp",
     "items": [
       {
-        "icon": "gauge",
-        "title": "Третий бенчмарк",
-        "text": "Пустыня, древний храм, песчаный червь и путник с посохом. Идёт около 75 секунд в 4K."
-      },
-      {
-        "icon": "cpu",
-        "title": "Нагружает всё сразу",
-        "text": "Видеокарта, процессор и память работают на пределе одновременно. Кадров будет меньше, чем в играх, так и задумано."
-      },
-      {
         "icon": "users",
-        "title": "Сравни с другом",
-        "text": "Результат «Бури» тоже виден в карточке друга, если включены «Друзья»."
+        "title": "Настройки графики друга",
+        "text": "Нажми на игру в карточке друга: тени, текстуры и остальное, а рядом то, что стоит у тебя. Свои настройки включаются в «Друзьях» отдельной строкой."
+      },
+      {
+        "icon": "palette",
+        "title": "Своя аватарка",
+        "text": "Любая картинка с компьютера или один из семи цветов. Меняется сразу везде: вверху, в «Настройках» и у друзей."
+      },
+      {
+        "icon": "gauge",
+        "title": "Что сейчас работает",
+        "text": "Новая кнопка справа сверху: пинг, чистка, запись игры и сколько занимает сам Volt. Забытое можно остановить там же."
+      },
+      {
+        "icon": "wrench",
+        "title": "Советы с кнопкой",
+        "text": "Если нужна программа ноутбука или видеокарты, Volt сам её откроет."
+      },
+      {
+        "icon": "wifi",
+        "title": "Живой пинг не забывается",
+        "text": "Если на график 10 минут никто не смотрит и игра не идёт, он остановится сам."
+      },
+      {
+        "icon": "refresh",
+        "title": "Все обновления рядом",
+        "text": "Карточки прошлых версий можно листать. И сами они больше не пропадают."
       }
     ]
   }
