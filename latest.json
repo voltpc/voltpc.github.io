@@ -1,39 +1,29 @@
 {
-  "version": "0.6.0",
-  "url": "https://voltpc.github.io/download/0.6.0/Volt.exe",
-  "sha256": "83dc383ebdc0a590c9a16fec6b4686eec5bcd2d9f8b51a07fbb157fbe445643a",
-  "size": 17455104,
-  "date": "2026-12-26T12:43:24.403Z",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ2dnNGx0d09DNEk1Zm5NWHEwL28vVHpDQ3RLWWlsSE9uRktVeWoyeHVYblJ2VGp2T3RvdXk2K3UvejJWbE92Y2dnM0p0SjVTaHU5ck4yRkk1YWF1c2c1TUwxamdSZ1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg5MDA1CWZpbGU6Vm9sdC5leGUKRDZRSzhrYVArMWs2ZVMxbkNRRnFmelgzQ0RETmwzeUR1V2kxc24vdXVmNFo2ZXgwUDFwc3NOUk03OGpzSWo2M2ZxbFNoTDNkM1NBSC9iUFFNRGZOQnc9PQo=",
-  "notes": "- Друзья. Добавь друга по коду и сравнивай очки, железо и игры. Пока не включишь, ничего не отправляется, а любую строку можно скрыть.\n- Живой пинг. График каждую секунду. Скакнуло — сразу видно почему: Wi-Fi, загрузка, провайдер или сам сервер.\n- Серверы игр. Пинг до городов CS2, Dota 2, Deadlock и Fortnite ещё до матча. Можно вписать и свой сервер.\n- Кто занимает интернет. Список программ, которые прямо сейчас качают или отправляют, и каналы Wi-Fi, где меньше соседей.\n- Разгон подбирает сам Volt. Маленькими шагами, с проверкой на ошибки и запасом. Проверенный разгон включается одной кнопкой, а прибавку можно измерить.",
+  "version": "0.7.0",
+  "url": "https://voltpc.github.io/download/0.7.0/Volt.exe",
+  "sha256": "5a7f4cb56e575698da5aa7d49661911b3ed0730e81039d394038a273457001cc",
+  "size": 17633280,
+  "date": "2026-12-26T15:40:40.799Z",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ2dnNGx0d09DNEtSQjVycWNuZy95UXZmTTNBeDRwbEJNcEovdm9FeHBOL0krNHNERUJEeFVqNmpTUkVrL25BVGJLZ010M2NHMVViQnFQc0g4cUsvYzV1ZEoxeVAxbUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk5NjQyCWZpbGU6Vm9sdC5leGUKaHE2eXdqelhWSmV0OVI3bnhQRkQ4TGx4SW5jRVFSaWlnZWdsVGFxOWFtT2ZDZDZYV1RIVnNWSHlVcTd3bTNBamk1STdMbEVndzc5aElXa0orK3FsQXc9PQo=",
+  "notes": "- Третий бенчмарк. Пустыня, древний храм, песчаный червь и путник с посохом. Идёт около 75 секунд в 4K.\n- Нагружает всё сразу. Видеокарта, процессор и память работают на пределе одновременно. Кадров будет меньше, чем в играх, так и задумано.\n- Сравни с другом. Результат «Бури» тоже виден в карточке друга, если включены «Друзья».",
   "card": {
-    "title": "Друзья, живой пинг и умный разгон",
-    "image": "https://voltpc.github.io/news/0.6.0.webp",
+    "title": "«Буря»: самый тяжёлый тест",
+    "image": "https://voltpc.github.io/news/0.7.0.webp",
     "items": [
       {
-        "icon": "users",
-        "title": "Друзья",
-        "text": "Добавь друга по коду и сравнивай очки, железо и игры. Пока не включишь, ничего не отправляется, а любую строку можно скрыть."
-      },
-      {
-        "icon": "wifi",
-        "title": "Живой пинг",
-        "text": "График каждую секунду. Скакнуло — сразу видно почему: Wi-Fi, загрузка, провайдер или сам сервер."
-      },
-      {
-        "icon": "monitor",
-        "title": "Серверы игр",
-        "text": "Пинг до городов CS2, Dota 2, Deadlock и Fortnite ещё до матча. Можно вписать и свой сервер."
-      },
-      {
-        "icon": "download",
-        "title": "Кто занимает интернет",
-        "text": "Список программ, которые прямо сейчас качают или отправляют, и каналы Wi-Fi, где меньше соседей."
+        "icon": "gauge",
+        "title": "Третий бенчмарк",
+        "text": "Пустыня, древний храм, песчаный червь и путник с посохом. Идёт около 75 секунд в 4K."
       },
       {
         "icon": "cpu",
-        "title": "Разгон подбирает сам Volt",
-        "text": "Маленькими шагами, с проверкой на ошибки и запасом. Проверенный разгон включается одной кнопкой, а прибавку можно измерить."
+        "title": "Нагружает всё сразу",
+        "text": "Видеокарта, процессор и память работают на пределе одновременно. Кадров будет меньше, чем в играх, так и задумано."
+      },
+      {
+        "icon": "users",
+        "title": "Сравни с другом",
+        "text": "Результат «Бури» тоже виден в карточке друга, если включены «Друзья»."
       }
     ]
   }
